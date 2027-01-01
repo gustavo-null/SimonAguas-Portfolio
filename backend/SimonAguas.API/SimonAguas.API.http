@@ -1,0 +1,7 @@
+@SimonAguas.API_HostAddress = https://localhost:7171
+
+# Esperado: 401 sem sessão autenticada.
+GET {{SimonAguas.API_HostAddress}}/api/clientes
+Accept: application/json
+
+###
